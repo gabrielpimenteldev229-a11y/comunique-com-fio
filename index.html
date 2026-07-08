@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html>
+<head>
+<!--configurações da pagina-->
+<meta charset="UTF-8">
+<meta name="viewport"
+content="width=device-width, initial-scale=1.0">
+<!--Título que aparece na aba do navegador-->
+<title>Comunique com Fio</title>
+<!--Conecta o arquivo CSS ao HTML-->
+
+<link rel="stylesheet"
+href="style.css">
+</head>
+
+<body>
+<!--HEADER - Topo da página com logo e menu-->
+<header>
+<div class="container">
+<img src="logoe.svg"
+alt="logo comunique com fio"
+class="logoe">
+<nav>
+<a href="#home">Home</a>
+<a href="#servicos">Serviços</a>
+<a href="#sobre">Sobre</a>
+<a href="#contato">Contato</a>
+</nav>
+</div>
+</header>
+<!--Hero - Seção principal com frase de impacto-->
+<section id="home" class="hero">
+<div class="hero-container">
+<div class="hero-texto">
+<p class="hero-subtitulo">PARA EMPRESAS QUE BUSCAM COMUNICAÇÃO EFICIENTE</p>
+<h1>Transforme a comunicação da sua empresa em resultados reais</h1>
+<p class="hero-descricao"> Agende seu diagnóstico gratuito e descubra como podemos estruturar processos e treinar sua equipe.</p>
+
+<ul class="hero-lista">
+<li>Processos de comunicação mapeados</li>
+<li>Treinamentos práticos para sua equipe</li>
+<li> Especialistas dedicados ao seu négocio</li>
+</ul>
+</div>
+<!-- Lado direito - formulário de contato
+form é a tag HTML pra criar formulários
+Os inputs são os campos que o usuário preenche -->
+<div class="hero-form">
+<form id="form-diagnostico">
+<input type="text" id="nome" placeholder="Qual é o seu nome?">
+<input type="email" id="email" placeholder="Qual é o seu email">
+<input type="text" id="empresa" placeholder="Qual é o seu nome da sua empresa">
+<input type="tel" id="telefone" placeholder="Qual é o seu telefone?">
+<select id="tamanho">
+<option value="">Qual o tamanho da sua empresa?</option>
+<option value="1-10">1 a 10 funcionários</option>
+<option value="11-50">11 a 50 funcionários</option>
+<option value="50+">Mais de 50 funcionários</option>
+</select>
+<a onclick="enviarWpp()" class="botao-form">
+Faça o seu diagnóstico
+</a>
+</form>
+<script>
+function enviarWpp(){
+var nome = document.getElementById('nome').value;
+var email = document.getElementById('email').value;
+var empresa = document.getElementById('empresa').value;
+var telefone = document.getElementById('telefone').value;
+var tamanho = document.getElementById('tamanho').value;
+var mensagem = "Olá! Quero fazer meu diagnóstico gratuito.%0A"
++ "Nome: " + nome + "%0A"
++ "Email: " + email + "%0A"
++ "Empresa: " + empresa + "%0A"
++ "Telefone: " + telefone + "%0A"
++ "Tamanho da empresa: " + tamanho;
+window.open("https://wa.me/5598985183461?text=" + mensagem, "_blank");
+}
+</script>
+</div>
+</div>
+</section>
+
+<!--Serviços - O que a empresa oferece-->
+<section id="servicos" class="servicos">
+<h2> Nossos Serviços</h2>
+<div class="cards">
+<div class="card">
+<h3>Diagnóstico de Comunicação</h3>
+<p>Análise completa da comunicação da sua empresa com relatório e plano de ação.</p>
+</div>
+<div class="card">
+<h3>Treinamento de Equipe</h3>
+<p>Workshops prático de comunicação persuasiva, escuta activa e gestão de objeçoes</p>
+</div>
+<div class="card">
+<h3>Processos e SOPs</h3>
+<p>Mapeamento de fluxos, criação de manuais e estruturação de Notion.</p>
+</div>
+</div>
+</section>
+
+<!--SOBRE - Quem é a empresa -->
+<section id="sobre" class="sobre">
+<h2>Sobre Nós</h2>
+<p>A Comunique com fio é especialista em transformar a comunicação de empresas, criando processos claros e treinando equipes para resultados reais</p>
+</section>
+
+<section class="depoimento">
+<div class="depoimento-container">
+<div class="depoimento-texto">
+<p class="depoimento-citacao">A Comunique com Fio <span class="destaque-roxo">transformou a forma como nossa equipe se comunica</span> com os clientes."</p>
+<a href="#contato" class="botao-pill">Solicite seu diagnóstico →</a>
+</div>
+<div class="depoimento-info">
+<p class="depoimento-nome">Nome do Cliente</p>
+<p class="depoimento-cargo">Cargo Empresa</p>
+</div>
+</div>
+</section>
+
+<!-- CONTATO - Formas de falar com a-->
+
+<section id="contato" class="contato">
+<h2> Entre em contato</h2>
+<div class="contato-info">
+<a href="https://wa.me/5598985183461" class="botao-wpp">Whatsapp</a>
+<a href="mailto:comuniquecomfio@gmail.com">comuniquecomfio@gmail.com</a>
+</div>
+</section>
+
+<!-- FOOTER - Rodapé cm redes sociais -->
+<footer>
+<p>Siga-nos: <a href="https://instagram.com/comuniquecomfio" target="_blank">@comuniquecomfio</a></p>
+<p>&copy; Comunique com Fio. Todos os direitos reservados.</p>
+</footer>
+
+</body>
+
+</html>

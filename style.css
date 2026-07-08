@@ -1,0 +1,354 @@
+/* RESET */
+* {
+margin: 0;
+padding: 0;
+box-sizing: border-box;
+}
+
+body {
+font-family: 'Segoe UI', Arial, sans-serif;
+color: #1a1a2e;
+background-color: #ffffff;
+}
+
+.container {
+width: 90%;
+max-width: 1200px;
+margin: 0 auto;
+}
+
+/* HEADER */
+header {
+background-color: #7b4b94;
+padding: 30px 0;
+}
+
+header .container {
+display: flex;
+justify-content: space-between;
+align-items: center;
+}
+
+.logoe {
+height: 50px;
+
+}
+
+nav a {
+color: #ffffff;
+text-decoration: none;
+margin-left: 30px;
+font-size: 16px;
+transition: 0.3s;
+}
+
+nav a:hover {
+color: #7b4b94;
+}
+
+/* HERO */
+.hero{
+background-color: #0a0a0a;
+color: #ffffff;
+padding: 80px 20px;
+}
+
+.hero-container{
+display: flex;
+max-width: 1200px;
+margin: 0 auto;
+gap: 60px;
+align-items: center;
+}
+
+.hero-texto {
+flex: 1;
+}
+
+.hero-subtitulo {
+color: #7b4b94;
+font-size: 14px;
+font-weight: bold;
+letter-spacing: 1px;
+margin-bottom: 20px;
+}
+
+.hero-texto h1 {
+font-size: 40px;
+line-height: 1.2;
+margin-bottom: 20px;
+}
+
+.hero-descricao {
+color: #aaaaaa;
+font-size: 16px;
+line-height: 1.6;
+margin-bottom: 30px;
+}
+
+.hero-lista {
+list-style: none;
+padding: 0;
+}
+
+.hero-lista li {
+padding: 8px 0;
+font-size: 16px;
+font-weight: bold;
+}
+
+.hero-lista li::before {
+content: "✓ ";
+color:#7b4b94;
+font-weight: bold;
+}
+
+.hero-form {
+flex: 1;
+background-color: #e0e0e0;
+padding: 40px;
+border-radius: 10px;
+}
+
+.hero-form input,
+.hero-form select {
+width: 100%;
+padding: 15px;
+margin-bottom: 15px;
+border: none;
+border-radius: 5px;
+font-size: 16px;
+}
+
+.botao-form {
+display: block;
+width: 100%;
+padding: 18px;
+background-color: #25d366;
+color: #ffffff;
+border: none;
+border-radius: 5px;
+font-size: 18px;
+font-weight: bold;
+cursor: pointer;
+transition: 0.3s;
+}
+
+.botao-form:hover {
+background-color: #1da851;
+}
+
+.botao {
+display: inline-block;
+background-color: #ffffff;
+color: #7b4b94;
+padding: 15px 40px;
+text-decoration: none;
+border-radius: 5px;
+font-size: 18px;
+font-weight: bold;
+transition: 0.3s;
+}
+
+.botao-wpp {
+background-color: #25d366;
+color: #ffffff;
+display: inline-block;
+padding: 15px 40px;
+text-decoration: none;
+border-radius: 5px;
+font-size: 18px;
+font-weight: bold;
+transition: 0.3s;
+}
+
+.botao-wpp:hover{
+background-color: #1da851;
+}
+
+.card:hover {
+transform: translateY(-5px);
+transition: 0.3s;
+}
+
+.botao:hover {
+background-color: #1a1a2e;
+color: #ffffff;
+}
+
+/* SERVICOS */
+.servicos {
+padding: 80px 20px;
+text-align: center;
+background-color: #f5f5f5;
+}
+
+.servicos h2 {
+font-size: 32px;
+margin-bottom: 50px;
+color: #1a1a2e;
+}
+
+.cards {
+display: flex;
+justify-content: center;
+gap: 30px;
+flex-wrap: wrap;
+}
+
+.card {
+background-color: #ffffff;
+padding: 40px 30px;
+border-radius: 10px;
+width: 300px;
+box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+}
+
+.card h3 {
+color: #7b4b94;
+margin-bottom: 15px;
+font-size: 22px;
+}
+
+.card p {
+font-size: 16px;
+line-height: 1.6;
+}
+
+/* SOBRE */
+.sobre {
+padding: 80px 20px;
+text-align: center;
+max-width: 800px;
+margin: 0 auto;
+}
+
+.sobre h2 {
+font-size: 32px;
+margin-bottom: 30px;
+color: #1a1a2e;
+}
+
+.sobre p {
+font-size: 18px;
+line-height: 1.8;
+color: #444444;
+}
+
+/* CONTATO */
+.contato {
+background-color: #1a1a2e;
+color: #ffffff;
+text-align: center;
+padding: 80px 20px;
+}
+
+.contato h2 {
+font-size: 32px;
+margin-bottom: 30px;
+}
+
+.contato-info {
+display: flex;
+justify-content: center;
+align-items: center;
+gap: 30px;
+flex-wrap: wrap;
+}
+
+.contato-info a {
+color: #ffffff;
+text-decoration: none;
+font-size: 18px;
+}
+
+/* FOOTER */
+footer {
+background-color: #7b4b94;
+color: #ffffff;
+text-align: center;
+padding: 30px 20px;
+}
+
+footer a {
+color: #ffffff;
+text-decoration: none;
+font-weight: bold;
+}
+
+footer p {
+margin-bottom: 10px;
+font-size: 14px;
+}
+
+.depoimento {
+padding: 80px 20px;
+background-color: #f9f9f9;
+}
+.depoimento-container {
+max-width: 900px;
+margin: 0 auto;
+text-align: center;
+}
+.depoimento-citacao {
+font-size: 28px;
+line-height: 1.4;
+margin-bottom: 30px;
+color: #1a1a2e;
+}
+.destaque-roxo {
+color: #7b4b94;
+font-weight: bold;
+}
+.botao-pill {
+display: inline-block;
+background-color: #25d366;
+color: #ffffff;
+padding: 15px 30px;
+border-radius: 50px;
+text-decoration: none;
+font-weight: bold;
+transition: 0.3s
+}
+.botao-pill:hover {
+background-color: #1da851;
+}
+.depoimento-info {
+margin-top: 30px;
+}
+.depoimento-nome {
+font-weight: bold;
+font-size: 18px;
+color: #1a1a2e;
+}
+.depoimento-cargo {
+color: #777777;
+font-size: 14px;
+}
+/* RESPONSIVO - Adapta o site pra telas menores (celular)
+@media é uma regra que só ativa quando a tela for menor que 760px*/
+@media (max-width: 768px) {
+/*menu vai para baixo da logo*/
+header .container {
+flex-direction: column;
+/* muda de linha (horizontal) pra coluna ?(vertical)*/
+}
+
+/* Titulo menor pra caber na tela*/
+.hero-container {
+flex-direction: column;
+}
+
+.hero h1{
+font-size: 28px;
+
+}
+.hero p {
+font-size: 16px;
+}
+
+.cards {
+flex-direction: column;
+align-items: center;
+}
+}
